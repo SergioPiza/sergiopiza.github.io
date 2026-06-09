@@ -6,8 +6,8 @@ export const resumeData = {
   contact: {
     website: 'sergiopiza.com',
     websiteHref: 'https://sergiopiza.com',
-    email: 'sergio@sergiopiza.com',
-    emailHref: 'mailto:sergio@sergiopiza.com',
+    email: 'sergiopiza@gmail.com',
+    emailHref: 'mailto:sergiopiza@gmail.com',
     linkedin: 'linkedin.com/in/sergiopiza',
     linkedinHref: 'https://www.linkedin.com/in/sergiopiza/',
     github: 'github.com/sergiopiza',

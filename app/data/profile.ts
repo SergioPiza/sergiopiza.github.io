@@ -58,8 +58,8 @@ export const profile = {
     'ChatGPT, write me hilarious data engineering jokes for my website.',
   ],
   contact: {
-    email: 'mailto:sergio@sergiopiza.com',
-    emailLabel: 'sergio@sergiopiza.com',
+    email: 'mailto:sergiopiza@gmail.com',
+    emailLabel: 'sergiopiza@gmail.com',
     github: 'https://github.com/sergiopiza',
     linkedin: 'https://www.linkedin.com/in/sergiopiza/',
   },
